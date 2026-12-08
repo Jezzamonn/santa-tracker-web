@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+ Copyright 2026 Google LLC
+
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-260 -900 2120 2480" width="1600" height="900">
+  <!-- Crisp flat geometric cast shadow beneath penguin on the cream windowsill -->
+  <ellipse cx="526" cy="605" rx="78" ry="12" fill="#8AB8D4" opacity="0.24"/>
+  <ellipse cx="526" cy="604" rx="74" ry="10" fill="#9B896D" opacity="0.48"/>
+
+  <!-- Official Google Santa Tracker Penguin (SantaTracker_side-characters.ai p.1) perched on windowsill -->
+  <g class="lofi-penguin-body">
+    <g transform="translate(524 603) scale(1.62) translate(-292 -272)">
+      <path d="M275.18 165.41 L251.46 168.99 L270.9 176.69" fill="#f9d232"/>
+      <path d="M255.52 272 C255.52 194.22 272.42 149.63 293.26 149.63 C314.11 149.63 331 194.22 331 272" fill="#221f1f"/>
+      <path d="M310.67 272 C307.42 228.78 288.82 194.56 265.09 186.06 C258.88 207.08 255.08 239.58 255.08 272" fill="#ffffff"/>
+      <path d="M254.57 272 C254.57 261.19 260.41 258.96 267.61 258.96 C274.82 258.96 280.66 261.2 280.66 272" fill="#f9d232"/>
+      <!-- Animated blinking penguin eye ring -->
+      <g class="lofi-penguin-eye">
+        <path d="M293.05 170.72 C293.05 172.86 291.32 174.59 289.19 174.59 C287.06 174.59 285.32 172.86 285.32 170.72" fill="none" stroke="#ffffff" stroke-width="3"/>
+        <path d="M293.05 170.73 C293.05 168.59 291.32 166.86 289.19 166.86 C287.06 166.86 285.32 168.59 285.32 170.73" fill="none" stroke="#ffffff" stroke-width="3"/>
+      </g>
+      <!-- Cozy flat Santa Tracker Primary Red festive scarf with swaying tail hanging toward sill -->
+      <g>
+        <g class="lofi-penguin-scarf">
+          <path fill="#D92626" d="M300 190 L328 214 L318 224 L292 200 Z"/>
+          <rect x="321" y="216" width="2.4" height="7" transform="rotate(-40 321 216)" fill="#D92626"/>
+          <rect x="317" y="219" width="2.4" height="7" transform="rotate(-40 317 219)" fill="#D92626"/>
+          <rect x="313" y="222" width="2.4" height="7" transform="rotate(-40 313 222)" fill="#D92626"/>
+        </g>
+        <rect x="261" y="182" width="54" height="12" rx="6" fill="#FF3333"/>
+      </g>
+    </g>
+    <!-- Cute small flat flipper resting on side with periodic gentle wave -->
+    <g class="lofi-penguin-wing">
+      <path fill="#453F3D" d="M548 518 C568 524 576 550 564 568 C550 566 538 548 540 528 C541 521 544 517 548 518 Z"/>
+    </g>
+  </g>
+</svg>

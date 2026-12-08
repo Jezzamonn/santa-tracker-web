@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+ Copyright 2026 Google LLC
+
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-260 -900 2120 2480" width="1600" height="900">
+  <defs>
+    <clipPath id="el-page-right-clip">
+      <polygon points="576,658 730,650 758,746 598,758"/>
+    </clipPath>
+    <clipPath id="el-page-spread-clip">
+      <polygon points="416,670 730,650 758,746 440,766"/>
+    </clipPath>
+    <linearGradient id="el-page-wipe-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D8DDE2" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#D1C2A6" stop-opacity="0.76"/>
+      <stop offset="62%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#FFFDF7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="el-pencil-clip">
+      <rect x="0" y="-7.5" width="98" height="15" rx="3"/>
+    </clipPath>
+    <clipPath id="el-torso-clip">
+      <rect x="-126" y="-40" width="252" height="420" rx="126"/>
+    </clipPath>
+    <clipPath id="el-focused-eye-clip">
+      <rect x="386" y="1040.4" width="32" height="18" transform="rotate(-18 401.31 1045.48)"/>
+    </clipPath>
+    <clipPath id="el-chin-hand-clip">
+      <circle cx="858" cy="465" r="37"/>
+    </clipPath>
+    <clipPath id="el-chin-cuff-clip">
+      <rect x="812" y="485" width="92" height="38" rx="19" transform="rotate(8 858 504)"/>
+    </clipPath>
+  </defs>
+
+  <!-- Rounded plush Santa Tracker crimson high-back desk chair -->
+  <g>
+    <path fill="#D92626" d="M1248 552 C1252 446 1296 378 1388 374 C1482 370 1560 432 1578 540 C1594 638 1558 796 1506 860 L1228 860 C1234 756 1244 648 1248 552 Z"/>
+    <path fill="#EE6262" d="M1258 552 C1262 458 1300 396 1384 388 C1326 414 1298 474 1292 562 C1286 660 1276 762 1270 860 L1242 860 C1248 756 1254 648 1258 552 Z" opacity="0.72"/>
+    <path fill="#B71C1C" d="M1480 396 C1538 428 1568 484 1578 540 C1594 638 1558 796 1506 860 L1422 860 C1478 766 1514 636 1502 536 C1496 482 1488 436 1480 396 Z"/>
+  </g>
+
+  <!-- Open cream sketchbook raised comfortably clear of the bottom ~100px song-title banner zone -->
+  <g>
+    <polygon points="406,676 734,658 766,758 434,780" fill="#4A2312" opacity="0.42"/>
+    <polygon points="408,671 734,651 764,751 434,773" fill="#B71C1C"/>
+    <polygon points="412,670 438,767 438,772 412,675" fill="#D8DDE2"/>
+    <polygon points="438,763 598,753 758,743 758,750 598,761 438,770" fill="#D8DDE2"/>
+    <!-- Left cream page (faint ghost of previously finished Santa doodle) -->
+    <polygon points="416,670 576,658 598,755 440,764" fill="#F3ECDC"/>
+    <path fill="#E1D6BE" d="M550 660 L576 658 L598 755 L570 757 Z"/>
+    <g id="el-doodle-prev" transform="translate(507 711) rotate(-4) skewX(-12) scale(1.08)" opacity="0.28"/>
+    <!-- Right bright ivory active drawing page -->
+    <polygon points="576,658 730,650 758,744 598,755" fill="#FFFDF6"/>
+    <path fill="#EFE5CE" d="M576,658 L594,657 L618,753 L598,755 Z"/>
+    <line x1="576" y1="658" x2="598" y2="755" stroke="#B9BDC3" stroke-width="3" stroke-linecap="round"/>
+    <g clip-path="url(#el-page-right-clip)">
+      <g id="el-doodle-active" transform="translate(662 701) rotate(-4) skewX(-12) scale(1.08)"/>
+    </g>
+    <!-- Smooth page-turn wipe highlight -->
+    <g clip-path="url(#el-page-spread-clip)">
+      <rect id="el-page-wipe" x="760" y="634" width="130" height="150" transform="skewX(-12)" fill="url(#el-page-wipe-grad)" opacity="0"/>
+    </g>
+  </g>
+
+  <!-- Crisp flat desk contact shadow beneath the elf's resting tubular arms -->
+  <ellipse cx="892" cy="752" rx="188" ry="26" fill="#4B2311" opacity="0.4"/>
+
+  <!-- Official Google Santa Tracker Female Elf (assembled verbatim from SantaTracker_elves_views.ai p.1, p.12, p.17) -->
+  <g class="lofi-elf-torso">
+    <!-- Far constant-width tubular round-capped elf arm propped on desk, cradling chin on iconic dot hand -->
+    <path fill="none" stroke="#1A844B" stroke-width="58" stroke-linecap="round" stroke-linejoin="round" d="M956 544 C886 588 830 650 822 718 L860 496"/>
+    <path fill="none" stroke="#30A658" stroke-width="18" stroke-linecap="round" d="M824 686 L852 520" opacity="0.5"/>
+    <!-- Canonical Santa Tracker shaded dot hand tucked under chin (Skin2 #E0BB95 + flat Skin3 #BF8F68 jaw cast shadow) -->
+    <g clip-path="url(#el-chin-hand-clip)">
+      <circle cx="858" cy="465" r="37" fill="#E0BB95"/>
+      <circle cx="876" cy="472" r="37" fill="#BF8F68" opacity="0.28"/>
+      <circle cx="912" cy="355" r="123" fill="#BF8F68" opacity="0.68"/>
+    </g>
+    <g clip-path="url(#el-chin-cuff-clip)">
+      <rect x="812" y="485" width="92" height="38" rx="19" transform="rotate(8 858 504)" fill="#FFFFFF"/>
+      <rect x="806" y="510" width="104" height="20" transform="rotate(8 858 504)" fill="#D8DDE2"/>
+    </g>
+
+    <!-- Official Santa Tracker capsule torso (leaning forward in relaxed study pose, matching exact head diameter) -->
+    <g transform="translate(1038 504) rotate(-22)">
+      <g clip-path="url(#el-torso-clip)">
+        <rect x="-126" y="-40" width="252" height="420" rx="126" fill="#219750"/>
+        <!-- Sharp-edged vertical flat Santa Tracker shadow half (colors.csv Green -2 / Green -3) -->
+        <rect x="28" y="-40" width="110" height="420" fill="#1A844B"/>
+        <rect x="86" y="-40" width="52" height="420" fill="#226D45"/>
+        <!-- Lit bright highlight strip along front capsule contour -->
+        <rect x="-126" y="-40" width="38" height="420" fill="#30A658"/>
+        <!-- Iconic thick Santa Tracker black elf belt & golden square buckle -->
+        <rect x="-126" y="198" width="252" height="62" fill="#332F2E"/>
+        <rect x="-126" y="198" width="54" height="62" fill="#F8C329"/>
+      </g>
+    </g>
+
+    <!-- Official chunky fringed side-profile scarf from SantaTracker_elves_views.ai (p.12 row 2 col 2, Primary Red) -->
+    <g transform="translate(966 472) rotate(-14) scale(-2.9 2.9) translate(-392.7 -674)">
+      <g class="lofi-scarf-tail">
+        <path d="M367.69 755.41 L393.44 755.41 L393.44 680.11 L367.69 680.11 Z" fill="#d92626"/>
+        <path d="M357.2 746.65 L393.43 680.11 L370.82 667.81 L334.58 734.35 Z" fill="#d92626"/>
+        <path d="M389.76 764.94 L393.44 764.94 L393.44 755.41 L389.76 755.41 Z" fill="#d92626"/>
+        <path d="M382.4 764.94 L386.08 764.94 L386.08 755.41 L382.4 755.41 Z" fill="#d92626"/>
+        <path d="M375.04 764.94 L378.72 764.94 L378.72 755.41 L375.04 755.41 Z" fill="#d92626"/>
+        <path d="M367.69 764.94 L371.36 764.94 L371.36 755.41 L367.69 755.41 Z" fill="#d92626"/>
+        <path d="M349.38 753.25 L352.61 755.01 L357.2 746.65 L353.97 744.9 Z" fill="#d92626"/>
+        <path d="M342.92 749.74 L346.15 751.49 L350.74 743.14 L347.5 741.38 Z" fill="#d92626"/>
+        <path d="M336.45 746.22 L339.68 747.98 L344.27 739.62 L341.04 737.87 Z" fill="#d92626"/>
+        <path d="M329.99 742.71 L333.22 744.46 L337.81 736.11 L334.58 734.35 Z" fill="#d92626"/>
+      </g>
+      <path d="M358.12 692.99 L428.75 692.99 C432.8 692.99 436.08 689.7 436.08 685.65 L436.08 674.58 C436.08 670.52 432.8 667.24 428.75 667.24 L358.12 667.24 C354.07 667.24 350.78 670.52 350.78 674.58 L350.78 685.65 C350.78 689.7 354.07 692.99 358.12 692.99" fill="#ff3333"/>
+    </g>
+
+    <!-- Subtle flat head shadow resting directly inside the red scarf collar -->
+    <ellipse cx="950" cy="470" rx="74" ry="13" transform="rotate(-14 950 470)" fill="#B71C1C" opacity="0.42"/>
+
+    <!-- Head group (BPM-synced relaxed lofi head nod pivoted cleanly at neck/collar center) -->
+    <g id="el-head-pivot" class="lofi-head-bob">
+      <!-- Mirror official right-facing Santa Tracker head (384.08, 1057.71, r=42.65) tilted down toward sketchbook -->
+      <g transform="translate(914 344) rotate(-24) scale(-2.84 2.84) translate(-384.08 -1057.71)">
+        <!-- Official sweeping ponytail from SantaTracker_elves_views.ai (p.17, recolored warm Hair Brown #9b643d) -->
+        <g transform="translate(342 1044)">
+          <g class="lofi-ponytail">
+            <g transform="translate(-4 -4) rotate(-26) scale(1.06) translate(-1104 -1904)">
+              <path d="M1102.42 1902.15 C1097.02 1899.06 1090.05 1898.6 1083.86 1900.93 C1077.68 1903.26 1072.41 1908.35 1069.84 1914.45 C1066.51 1922.37 1067.71 1931.2 1065.08 1939.33 C1061.13 1951.49 1047.83 1960.48 1035.5 1959.33 C1039.82 1969.93 1049.54 1976.36 1061.22 1977.17 C1079.4 1978.43 1098.79 1967.36 1107.71 1950.63 C1116.63 1933.9 1117.79 1910.98 1102.42 1902.15" fill="#7c5539"/>
+            </g>
+            <g transform="rotate(-28) scale(1.02) translate(-1104 -1904)">
+              <path d="M1102.42 1902.15 C1097.02 1899.06 1090.05 1898.6 1083.86 1900.93 C1077.68 1903.26 1072.41 1908.35 1069.84 1914.45 C1066.51 1922.37 1067.71 1931.2 1065.08 1939.33 C1061.13 1951.49 1047.83 1960.48 1035.5 1959.33 C1039.82 1969.93 1049.54 1976.36 1061.22 1977.17 C1079.4 1978.43 1098.79 1967.36 1107.71 1950.63 C1116.63 1933.9 1117.79 1910.98 1102.42 1902.15" fill="#9b643d"/>
+            </g>
+          </g>
+          <!-- Festive Primary Red hair tie & tiny green holly sprig -->
+          <rect x="-11" y="-7" width="14" height="19" rx="7" transform="rotate(-16 -4 2)" fill="#FF3333"/>
+          <ellipse cx="-8" cy="-8" rx="7.5" ry="3.5" transform="rotate(38 -8 -8)" fill="#30A658"/>
+          <ellipse cx="-11" cy="-2" rx="7" ry="3.2" transform="rotate(8 -11 -2)" fill="#219750"/>
+          <circle cx="-4" cy="-3" r="3" fill="#FFE14D"/>
+        </g>
+
+        <!-- Verbatim lower & upper sweeping brown female elf hair dome (p.12) -->
+        <path d="M388.93 1056.43 C388.93 1084.29 366.34 1106.87 338.48 1106.87 L338.48 1056.43" fill="#9b643d"/>
+        <path d="M338.48 1057.71 C338.48 1029.85 355.06 1008.99 382.37 1009.69 C419.85 1010.66 416.13 1028.57 416.13 1056.43" fill="#9b643d"/>
+
+        <!-- Verbatim perfect-circle head (#fadcbc Skin1) & bold triangular side-profile Santa Tracker nose -->
+        <path d="M426.73 1057.71 C426.73 1081.26 407.64 1100.36 384.08 1100.36 C360.53 1100.36 341.43 1081.26 341.43 1057.71 C341.43 1034.15 360.53 1015.06 384.08 1015.06 C407.64 1015.06 426.73 1034.15 426.73 1057.71" fill="#fadcbc"/>
+        <path d="M417.06 1030.66 L443.33 1061.47 L426.47 1061.59" fill="#fadcbc"/>
+
+        <!-- Subtle warm Santa Tracker flat cheek blush circle (clear of repositioned earcup) -->
+        <circle cx="397.5" cy="1061.5" r="5.1" fill="#FFB1B1" opacity="0.58"/>
+
+        <!-- Calm peaceful closed flat-geometric mouth (serene lofi focus, matching colors.csv neutral brown) -->
+        <path fill="none" stroke="#8A5A3C" stroke-width="2.4" stroke-linecap="round" d="M423.2 1072.9 Q418.2 1073.4 413.4 1071.4"/>
+
+        <!-- Verbatim solid #332f2e Santa Tracker dot eye with calm nearly-level serene relaxed lid (no brow furrow, no sclera) -->
+        <g class="lofi-elf-eye">
+          <g clip-path="url(#el-focused-eye-clip)">
+            <path d="M409.93 1045.48 C409.93 1050.23 406.07 1054.09 401.31 1054.09 C396.55 1054.09 392.7 1050.23 392.7 1045.48 C392.7 1040.72 396.55 1036.86 401.31 1036.86 C406.07 1036.86 409.93 1040.72 409.93 1045.48" fill="#332f2e"/>
+          </g>
+        </g>
+
+        <!-- Verbatim sleek front sweeping bang & back hair drape (p.12) -->
+        <path d="M403.13 1017.07 C360.67 1005.89 338.96 1027.38 341.43 1063.81 C364.93 1065.49 401.37 1041.7 403.13 1017.07" fill="#9b643d"/>
+        <path d="M380.19 1044.08 C380.19 1077.61 362.84 1104.8 341.43 1104.8 L341.43 1044.08" fill="#9b643d"/>
+
+        <!-- Verbatim iconic tilted Santa Tracker red triangle elf hat + intact white pill brim + pom-pom (p.1) -->
+        <g transform="translate(-625.79 706.54)">
+          <path d="M964.27 351.17 L955.25 281.73 L1028.84 312.97" fill="#ff3333"/>
+          <path d="M939.99 273.56 C939.99 279.08 944.47 283.56 949.99 283.56 C955.52 283.56 960 279.08 960 273.56 C960 268.03 955.52 263.56 949.99 263.56 C944.47 263.56 939.99 268.03 939.99 273.56" fill="#ffffff"/>
+          <path d="M964.28 362.39 C960.89 362.39 957.59 360.66 955.71 357.55 C952.86 352.82 954.38 346.67 959.11 343.82 L1025.29 303.91 C1030.02 301.06 1036.17 302.58 1039.02 307.31 C1041.87 312.04 1040.35 318.18 1035.62 321.03 L969.44 360.95 C967.82 361.92 966.04 362.39 964.28 362.39" fill="#ffffff"/>
+        </g>
+
+        <!-- Crisp flat-geometric vintage cream-and-red over-ear lofi headphones centered over the ear base (ZERO TEXT!) -->
+        <g>
+          <!-- Headband routed neatly back along the crown/hat seam straight into the earcup slider -->
+          <path fill="none" stroke="#C9BEA3" stroke-width="10.2" stroke-linecap="round" d="M377.5 1015.5 C367.5 1020.5 363.2 1031.5 364.2 1044"/>
+          <path fill="none" stroke="#F5EFE0" stroke-width="7.8" stroke-linecap="round" d="M377.5 1015.5 C367.5 1020.5 363.2 1031.5 364.2 1044"/>
+          <!-- Verbatim upward-sweeping pointed flame elf ear + gold stud emerging cleanly behind/above the headphone cup -->
+          <g transform="translate(-7.5 -2.2)">
+            <path d="M382.88 1048.86 L361.07 1027.06 C361.07 1027.06 353.3 1051.2 366.92 1064.82 C368.96 1066.87 371.78 1068.13 374.9 1068.13 C381.13 1068.13 386.18 1063.08 386.18 1056.84 C386.18 1053.73 384.92 1050.91 382.88 1048.86" fill="#fadcbc"/>
+            <path d="M376.79 1063.28 C376.79 1064.46 375.83 1065.41 374.66 1065.41 C373.48 1065.41 372.52 1064.46 372.52 1063.28 C372.52 1062.1 373.48 1061.15 374.66 1061.15 C375.83 1061.15 376.79 1062.1 376.79 1063.28" fill="#ffe14d"/>
+          </g>
+          <rect x="358.8" y="1037" width="11.2" height="5.2" rx="2.4" transform="rotate(-7 364.4 1039.6)" fill="#FF3333"/>
+          <!-- Plush dark charcoal ear cushion, Primary Red collar ring, smooth cream faceplate anchored at real ear base -->
+          <circle cx="366.8" cy="1057.2" r="14.0" fill="#332F2E"/>
+          <circle cx="368.4" cy="1056.8" r="11.6" fill="#FF3333"/>
+          <circle cx="369.3" cy="1056.6" r="9.1" fill="#F2EBD9"/>
+          <circle cx="369.3" cy="1056.6" r="6.4" fill="none" stroke="#C9BEA3" stroke-width="0.85"/>
+          <circle cx="371.1" cy="1060.0" r="1.3" fill="#332F2E"/>
+          <circle cx="367.5" cy="1060.0" r="1.3" fill="#332F2E"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Near dynamic constant-width tubular round-capped Santa Tracker drawing arm (updated live by visuals.js) -->
+    <g id="el-drawing-arm-group">
+      <path id="el-drawing-arm-shadow" fill="none" stroke="#166F3F" stroke-width="64" stroke-linecap="round" stroke-linejoin="round" d="M1076 534 Q1038 726 958 728 L758 708"/>
+      <path id="el-drawing-arm" fill="none" stroke="#219750" stroke-width="58" stroke-linecap="round" stroke-linejoin="round" d="M1076 530 Q1038 722 958 724 L758 704"/>
+      <path id="el-drawing-arm-hi" fill="none" stroke="#30A658" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" d="M1066 532 Q1030 704 958 708 L762 689" opacity="0.65"/>
+    </g>
+
+    <!-- Animated canonical Santa Tracker circular dot hand + white pill cuff + candy-striped pencil (tip at exact (662, 701)) -->
+    <g id="el-drawing-hand">
+      <g transform="translate(662 701)">
+        <!-- Candy-cane-striped wooden pencil pivoting cleanly from exact graphite tip (0, 0) -->
+        <g transform="rotate(-50)">
+          <polygon points="0,0 26,-7.4 26,7.4" fill="#E0BB95"/>
+          <polygon points="0,0 9.5,-2.7 9.5,2.7" fill="#332F2E"/>
+          <g transform="translate(25 0)" clip-path="url(#el-pencil-clip)">
+            <rect x="0" y="-7.5" width="98" height="15" fill="#FFFFFF"/>
+            <polygon points="4,-8 16,-8 8,8 -4,8" fill="#FF3333"/>
+            <polygon points="24,-8 36,-8 28,8 16,8" fill="#FF3333"/>
+            <polygon points="44,-8 56,-8 48,8 36,8" fill="#FF3333"/>
+            <polygon points="64,-8 76,-8 68,8 56,8" fill="#FF3333"/>
+            <polygon points="84,-8 96,-8 88,8 76,8" fill="#FF3333"/>
+          </g>
+          <rect x="120" y="-7.6" width="12" height="15.2" rx="2" fill="#FFE14D"/>
+          <rect x="131" y="-7.2" width="13" height="14.4" rx="5.5" fill="#EE6262"/>
+        </g>
+
+        <!-- Canonical pure circular solid skin Santa Tracker dot hand (r=33) + subtle rounded thumb pill clasping pencil -->
+        <circle cx="48" cy="1" r="33" fill="#FADCBC"/>
+        <rect x="13" y="-17" width="35" height="15" rx="7.5" transform="rotate(-12 30 -9.5)" fill="#FADCBC"/>
+        <path fill="#E0BB95" d="M22 21 A33 33 0 0 0 80 10 A46 46 0 0 1 22 21 Z"/>
+        <!-- Canonical chunky white rounded-pill wrist cuff -->
+        <rect x="70" y="-39" width="38" height="78" rx="19" transform="rotate(4 89 0)" fill="#FFFFFF"/>
+        <path fill="#EFF1F3" d="M74 20 L106 20 C106 32 98 39 88 39 C78 39 72 32 74 20 Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
