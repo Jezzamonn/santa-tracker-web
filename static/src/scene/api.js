@@ -163,6 +163,7 @@ const sceneApi = (function() {
     'gameover': false,
     'go': false,
     'error': false,
+    'audioUnlocked': false,
   };
   for (const key in bufferNames) {
     const listType = bufferNames[key];

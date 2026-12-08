@@ -212,6 +212,8 @@ document.body.addEventListener('click', globalClickHandler(scope, go));
 const kplayInstance = kplay.prepare();
 
 
+let unlockAutoMutedAudio = () => {};
+
 /**
  * Handles audio.
  */
@@ -234,16 +236,28 @@ const kplayInstance = kplay.prepare();
 
   // Start "muted" if the browser is disallowing audio.
   const initialSuspended = kplayInstance.suspended;
+  let autoMuted = initialSuspended;
+  let audioTrigger = 0;
   global.setState({muted: initialSuspended});
 
-  let audioTrigger = 0;
+  // Allow a scene that unlocks its own Web Audio on a user gesture to clear the
+  // initial autoplay-induced mute state without overriding an explicit mute.
+  unlockAutoMutedAudio = () => {
+    if (!autoMuted || !global.getState().muted) {
+      return;
+    }
+    autoMuted = false;
+    ++audioTrigger;
+    Promise.resolve(kplayInstance.resume()).catch(() => {});
+    global.setState({muted: false});
+  };
 
   chromeElement.addEventListener('audio', (ev) => {
     const wasMuted = ev.detail;
+    autoMuted = false;
+    const localAudioTrigger = ++audioTrigger;
 
     if (kplayInstance.suspended && wasMuted) {
-      const localAudioTrigger = audioTrigger;
-
       // unmute only on resume
       kplayInstance.resume().then(() => {
         // prevent further actions if we muted again
@@ -254,8 +268,6 @@ const kplayInstance = kplay.prepare();
     } else {
       global.setState({muted: !wasMuted});
     }
-
-    ++audioTrigger;
   });
 }());
 
@@ -610,6 +622,10 @@ async function runner(control, route) {
         tutorialOverlayElement.dismiss(...payload);
         continue;
 
+      case 'audio-unlocked':
+        unlockAutoMutedAudio();
+        continue;
+
       case 'focus-on-menu':
         // We dig into the shadow root of this component, which sort of breaks
         // encapsulation. A 'nicer' approach might be to add some functionality
@@ -693,6 +709,7 @@ loaderElement.addEventListener(gameloader.events.prepare, (ev) => {
       return false;
     }
     document.body.classList.remove('loading');  // hide dots
+    control.send({type: global.getState().muted ? 'muted' : 'unmuted'});
     control.send({type: 'ready'});
     window.dispatchEvent(new CustomEvent('entrypoint-route', {detail: route}));
 
